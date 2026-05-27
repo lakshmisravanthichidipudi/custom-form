@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Get In Touch</title>
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+
+        h2 {
+            color: #333333;
+            margin-bottom: 10px;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        p.subtitle {
+            color: #666666;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #444444;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus {
+            border-color: #0070d2; /* Salesforce Blue */
+            outline: none;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: #0070d2;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005fb2;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Contact Us</h2>
+    <p class="subtitle">Please fill out the form below to connect with our team.</p>
+
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dhg000000Jo9E" method="POST">
+
+        <input type="hidden" name="oid" value="00Dhg000000Jo9E">
+        <input type="hidden" name="retURL" value="https://www.google.com">
+
+        <div class="form-group">
+            <label for="first_name">First Name</label>
+            <input id="first_name" maxlength="40" name="first_name" type="text" placeholder="John" required />
+        </div>
+
+        <div class="form-group">
+            <label for="last_name">Last Name</label>
+            <input id="last_name" maxlength="80" name="last_name" type="text" placeholder="Doe" required />
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" maxlength="80" name="email" type="email" placeholder="john.doe@example.com" required />
+        </div>
+
+        <div class="form-group">
+            <label for="company">Company</label>
+            <input id="company" maxlength="40" name="company" type="text" placeholder="Acme Corp" />
+        </div>
+
+        <div class="form-group">
+            <label for="city">City</label>
+            <input id="city" maxlength="40" name="city" type="text" placeholder="San Francisco" />
+        </div>
+
+        <div class="form-group">
+            <label for="state">State/Province</label>
+            <input id="state" maxlength="20" name="state" type="text" placeholder="CA" />
+        </div>
+
+        <input type="submit" name="submit" value="Submit Details">
+
+    </form>
+    </div>
+
+</body>
+</html>
